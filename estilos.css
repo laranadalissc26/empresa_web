@@ -1,0 +1,55 @@
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f4f7f6;
+}
+header {
+    background-color: #1a365d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+}
+h2 {
+    color: #1a365d;
+    border-bottom: 2px solid #1a365d;
+    padding-bottom: 5px;
+}
+.introduccion-contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;       
+    align-items: center;
+}
+.texto-introduccion {
+    flex: 1;     
+    min-width: 280px;
+}
+.intro-imagen {
+    flex: 1;        
+    min-width: 280px;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.contacto {
+    margin-top: 30px;
+    padding: 15px;
+    background-color: #e2e8f0;
+    border-radius: 8px;
+}
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2d3748;
+    color: white;
+    margin-top: 40px;
+}
